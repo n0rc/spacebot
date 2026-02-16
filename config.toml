@@ -1,0 +1,14 @@
+[default]
+tmpfile = "/tmp/spacebot.tmp"
+
+[irc]
+server = "irc.example.com"
+port = 6697
+username = "spacebot"
+password = "hunter2"
+nickname = "spacebot"
+channel = "#announce"
+
+[storage]
+mountpoint = "/tmp"
+threshold = 100000000000

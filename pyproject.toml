@@ -1,0 +1,8 @@
+[project]
+name = "spacebot"
+version = "0.1.0"
+description = "IRC bot that announces disk space warnings"
+requires-python = ">=3.13"
+dependencies = [
+    "irc>=20.5.0",
+]
